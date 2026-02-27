@@ -1,0 +1,57 @@
+.root {
+    -fx-background-color: #fff0f6;
+}
+
+/* LABEL */
+.label {
+    -fx-font-weight: bold;
+}
+
+/* LIST VIEW BACKGROUND */
+.list-view {
+    -fx-background-color: #ffe4ec;
+}
+
+/* LIST VIEW CELLS */
+.list-cell {
+    -fx-background-color: #ffe4ec;
+    -fx-text-fill: black;
+}
+
+/* HOVER */
+.list-cell:hover {
+    -fx-background-color: #ffd6e7;
+}
+
+/* SELECTED CELL */
+.list-cell:selected {
+    -fx-background-color: #ff8fb1;
+    -fx-text-fill: white;
+}
+
+/* TABLE VIEW */
+.table-view {
+    -fx-background-color: #ffe4ec;
+}
+
+/* TABLE ROWS */
+.table-row-cell {
+    -fx-background-color: #ffe4ec;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #ff8fb1;
+}
+
+/* BUTTON */
+.button {
+    -fx-background-color: #ff8fb1;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* TEXT FIELD */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #ff8fb1;
+}

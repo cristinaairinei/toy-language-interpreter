@@ -1,0 +1,2846 @@
+ExeStack: [(string varf; (varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = ValueExpression{val=test.in}; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))), varf = test.in]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))]
+SymTable: {varf=test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))), openRFile(VariableExpression{id='varf'})]
+SymTable: {varf=test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))), varf = src/view/test.in]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))), openRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))), int varc]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'}), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {src/view/test.in=java.io.BufferedReader@2d98a335}
+
+ExeStack: []
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {}
+
+ExeStack: [(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))), varf = src/view/test.in]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))), openRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))), int varc]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'}), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: []
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {}
+
+ExeStack: [(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))), string varf]
+SymTable: {}
+Out: []
+FileTable: {}
+
+ExeStack: [(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))), varf = src/view/test.in]
+SymTable: {varf=}
+Out: []
+FileTable: {}
+
+ExeStack: [(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))), openRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {}
+
+ExeStack: [(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))), int varc]
+SymTable: {varf=src/view/test.in}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=0}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: []
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})), readFile(VariableExpression{id='varf'}, varc)]
+SymTable: {varf=src/view/test.in, varc=10}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'}), Print(VariableExpression{id='varc'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: [closeRFile(VariableExpression{id='varf'})]
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {src/view/test.in=java.io.BufferedReader@568db2f2}
+
+ExeStack: []
+SymTable: {varf=src/view/test.in, varc=20}
+Out: [10, 20]
+FileTable: {}
+
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+-----------------------------------------
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+-----------------------------------------
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+-----------------------------------------
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 20
+Out:
+10
+20
+FileTable:
+-----------------------------------------
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+-----------------------------------------
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+-----------------------------------------
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+-----------------------------------------
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+ID = 1
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+ID = 1
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(string varf; (varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+string varf
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(varf = src/view/test.in; (openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+varf = src/view/test.in
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> 
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(openRFile(VariableExpression{id='varf'}); (int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+openRFile(VariableExpression{id='varf'})
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int varc; (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+int varc
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 0
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); (readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(readFile(VariableExpression{id='varf'}, varc); (Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'})))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+readFile(VariableExpression{id='varf'}, varc)
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 10
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Print(VariableExpression{id='varc'}); closeRFile(VariableExpression{id='varf'}))
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+Print(VariableExpression{id='varc'})
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+closeRFile(VariableExpression{id='varf'})
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+src/view/test.in
+Heap:
+=====================
+ID = 1
+ExeStack:
+SymTable:
+varf -> src/view/test.in
+varc -> 56
+Out:
+10
+56
+FileTable:
+Heap:

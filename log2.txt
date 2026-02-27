@@ -1,0 +1,492 @@
+ExeStack:
+(int v; (v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+ExeStack:
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 10
+ExeStack:
+(int v; (v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+ExeStack:
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 10
+ID = 2
+ExeStack:
+(int v; (v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+ID = 2
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+ID = 2
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+ID = 2
+ExeStack:
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 10
+=====================
+ID = 2
+ExeStack:
+(int v; (v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+int v
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(v = 10; (Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+v = 10
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 0
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(Ref(int) a; (new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'}))))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+Ref(int) a
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+(new(a, VariableExpression{id='v'}); Print(rH(VariableExpression{id='a'})))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+new(a, VariableExpression{id='v'})
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (0, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+=====================
+ID = 2
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+=====================
+ID = 2
+ExeStack:
+Print(rH(VariableExpression{id='a'}))
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+FileTable:
+Heap:
+1 -> 10
+=====================
+ID = 2
+ExeStack:
+SymTable:
+a -> (1, int)
+v -> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 10

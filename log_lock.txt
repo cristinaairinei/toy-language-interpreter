@@ -1,0 +1,8286 @@
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v1; (int x; (new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(int x; (new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(int x; (new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))
+SymTable:
+x -> 0
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))))
+SymTable:
+x -> 0
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))
+SymTable:
+x -> 0
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))
+SymTable:
+x -> 0
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x))))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 19
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 19
+=====================
+ID = 2
+ExeStack:
+SymTable:
+x -> 1
+v1 -> (1, int)
+Out:
+20
+FileTable:
+Heap:
+1 -> 19
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v1; (Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v1; (Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v1; (Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v1; (Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v1
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(Ref(int) v2; (int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+Ref(int) v2
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int x; (int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int x
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(int q; (new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+int q
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v1, 20); (new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+new(v1, 20)
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (0, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(new(v2, 30); (newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+new(v2, 30)
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (0, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(x); (fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(x)
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 0
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))); (newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))))
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(newLock(q); (fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))); (lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+newLock(q)
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+fork((lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))))
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))); (nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(lock(x); (wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x)))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+fork((fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))))
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) * 10); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))); (lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) * 10)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+fork((lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))))
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 20
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(nop; (lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+(lock(q); (wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 2
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+nop
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+lock(x)
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+(lock(x); (Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+(wH(v1, rH(VariableExpression{id='v1'}) - 1); unlock(x))
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) * 10); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 3
+ExeStack:
+wH(v1, rH(VariableExpression{id='v1'}) - 1)
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 4
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) * 10)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 200
+2 -> 30
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+unlock(x)
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+lock(q)
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 3
+ExeStack:
+SymTable:
+q -> 0
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 4
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+lock(x)
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+(wH(v2, rH(VariableExpression{id='v2'}) + 5); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v1'})); (unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 5
+ExeStack:
+wH(v2, rH(VariableExpression{id='v2'}) + 5)
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 300
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v1'}))
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 5
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(unlock(x); (lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q))))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(x)
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(lock(q); (Print(rH(VariableExpression{id='v2'})); unlock(q)))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+lock(q)
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+(Print(rH(VariableExpression{id='v2'})); unlock(q))
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+Print(rH(VariableExpression{id='v2'}))
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+unlock(q)
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
+=====================
+ID = 1
+ExeStack:
+SymTable:
+q -> 2
+x -> 1
+v1 -> (1, int)
+v2 -> (2, int)
+Out:
+199
+305
+FileTable:
+Heap:
+1 -> 199
+2 -> 305
